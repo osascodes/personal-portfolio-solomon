@@ -1,50 +1,54 @@
 # Solomon Kayode — Full-Stack Developer Portfolio
 
-A modern, high-performance personal portfolio website engineered for **Solomon Kayode**, positioned as a **Full-Stack Developer** with an academic background in **Computer Science**.
+A clean, modern personal portfolio website for **Solomon Kayode**, Full-Stack Developer.
 
 ---
 
-## 🌟 Positioning & Value Proposition
+## 🌟 Positioning & Value
 
-- **Name:** Solomon Kayode
-- **Role:** Full-Stack Developer & Software Engineer
+- **Role:** Full-Stack Developer
 - **Academic Foundation:** Computer Science
-- **Value Proposition:** Combining theoretical computational foundations (algorithms, data structures, systems architecture) with commercial web execution to engineer high-velocity digital solutions for individuals, brands, and growing businesses.
+- **Design Aesthetic:** Warm Ivory (`#F8F6F1`), Deep Forest Green (`#132B1E`), and Terracotta Orange (`#D97736`)
+- **Philosophy:** Clean code, high performance, and reliable web software without unnecessary fluff or template bloat.
 
 ---
 
-## 💼 Professional Services
+## 💼 What I Offer / Services
 
-1. **Full-Stack Web Development** — Custom client-server architecture, responsive frontends, RESTful APIs, and secure database layers built for scale.
-2. **Website Design and Development** — High-impact brand platforms with modern typography, built-in SEO, and responsive cross-browser performance.
-3. **WordPress Development** — Bespoke, lightweight WordPress themes and custom functionality engineered without bloat, giving clients total content autonomy.
-4. **WooCommerce & E-commerce Solutions** — High-converting online storefronts with streamlined checkout funnels, inventory management, and secure payment integrations.
-5. **Web Application Development** — Custom SaaS platforms, client portals, internal dashboards, and dynamic digital tools engineered for speed and workflow security.
-6. **Responsive Website Design** — Pixel-perfect, mobile-first design systems tested across smartphones, tablets, laptops, and ultra-wide displays.
+1. **Web Design & Development** – Modern, responsive websites designed and built around specific needs.
+2. **Web Redesign & Rebuild** – Improving outdated websites with better design, usability and performance.
+3. **Web Application Development** – Building functional web applications and custom digital solutions.
+4. **WordPress & WooCommerce** – Professional WordPress websites and online stores.
 
 ---
 
 ## 🛠️ Technology Stack
 
-| Domain | Technologies |
-| :--- | :--- |
-| **Frontend & UI Systems** | HTML5, CSS3 (Modern Flexbox & Grid, CSS Custom Properties), JavaScript (ES6+), React, Next.js, Bootstrap |
-| **Backend & Databases** | Node.js, Express.js, Supabase (PostgreSQL & Realtime), MongoDB, MySQL |
-| **CMS & E-commerce** | WordPress (Bespoke Themes & Headless), WooCommerce, Elementor |
-| **Workflow & Tooling** | Git (Distributed Version Control), Semantic Branching, Modern Tooling |
+- **Frontend:** React, Next.js, JavaScript, HTML5, CSS3, Bootstrap
+- **Backend & APIs:** Node.js, Express.js
+- **Databases:** Supabase, MySQL, MongoDB
+- **CMS & Commerce:** WordPress, WooCommerce
+- **Version Control:** Git
 
 ---
 
-## 🚀 Projects Section (Featured Roadmaps)
+## 🚀 Selected Work (Functional Category Filtering)
 
-Three polished flagship demonstrations currently in active development:
+Interactive project filters (**All**, **Frontend**, **Full Stack**) with dynamic card updates:
 
-1. **Hotel Website (Hospitality & Booking Experience)**  
-   *Demonstrates:* Multi-step room reservation engine, dynamic rate calculations, immersive suite galleries, and automated guest confirmation pipelines.
-2. **E-commerce Website (Omnichannel Retail Platform)**  
-   *Demonstrates:* Sub-second catalog browsing, instant multi-attribute filter engine, slide-out cart drawer, and headless commerce integration.
-3. **Real Estate Website (Property Showcase & Brokerage Platform)**  
-   *Demonstrates:* Geo-location property filtering, interactive neighborhood map pins, floorplans, and private inspection request workflows.
+1. **Hotel Website** (`Full Stack` &bull; `Coming Soon`) — Modern hotel website with booking functionality.
+2. **E-commerce Website** (`Full Stack` &bull; `Coming Soon`) — Sleek online store with advanced features.
+3. **Real Estate Website** (`Frontend` &bull; `Coming Soon`) — Property website with search and listings.
+
+All project cards feature sharp, high-resolution imagery.
+
+---
+
+## 📬 Contact Form & Details
+
+- **Contact Form:** Full Name, Email Address, Phone Number, Service Required dropdown (*Website*, *Online Store*, *Web Application*, *WordPress Website*, *Website Redesign*, *Other*), and Message.
+- **Working Submission Mechanism:** Validates all required inputs with user-friendly confirmation and WhatsApp fast-track link.
+- **Direct Reach:** Direct WhatsApp option, visible placeholder Email (`contact@example.com` with copy button), and visible placeholder Phone (`+234 000 000 0000`).
 
 ---
 
@@ -52,61 +56,34 @@ Three polished flagship demonstrations currently in active development:
 
 ```
 Solomon-Kayode-portfolio/
-├── index.html               # Main semantic HTML5 document with Schema.org & OpenGraph
-├── package.json             # NPM package scripts (Vite / Serve)
+├── index.html               # Main semantic HTML5 document
+├── package.json             # NPM package scripts
 ├── README.md                # Project documentation
 ├── css/
-│   ├── variables.css        # CSS Custom Properties (Colors, spacing, shadows)
-│   ├── base.css             # Resets, ambient background lighting, typography
-│   ├── components.css       # Buttons, badges, code console, cards, form inputs
-│   ├── layout.css           # Navigation capsule, hero, sections, footer
-│   ├── responsive.css       # Responsive breakpoints for mobile, tablet, desktop
-│   └── styles.css           # Main CSS entrypoint importing all modules
+│   └── styles.css           # Clean, responsive CSS stylesheet
 ├── js/
-│   ├── main.js              # Application entrypoint & tech filter logic
-│   ├── console.js           # Interactive hero developer console
-│   ├── contact.js           # Working inquiry form validation & WhatsApp generator
-│   └── animations.js        # Scroll-based intersection observer & nav spy
+│   └── main.js              # Navigation spy, project category filter & contact form logic
 └── assets/
-    ├── favicon.svg          # Stylized SK brand monogram
-    ├── og-preview.svg       # 1200x630 social sharing card
-    ├── project-hotel.svg    # Architectural hotel booking preview
-    ├── project-ecommerce.svg# Omnichannel retail storefront preview
-    └── project-realestate.svg# PropTech property search & map preview
+    ├── favicon.svg          # Favicon
+    ├── og-preview.svg       # Social preview card
+    ├── hero-graphic.svg     # Abstract architectural code visual
+    ├── hotel-project.jpg    # High-resolution hotel visual
+    ├── ecommerce-project.jpg# High-resolution e-commerce visual
+    ├── realestate-project.jpg# High-resolution real estate visual
+    └── icons/               # Official colorful tech brand SVGs
 ```
 
 ---
 
-## 💻 Local Development & Preview
+## 💻 Local Preview
 
-You can preview the website immediately using any standard web server or Node.js environment:
-
-### Option 1: Using Node & npx (Zero install)
+Open `index.html` directly in your browser, or run:
 ```bash
 npx serve .
 ```
-
-### Option 2: Using Vite
-```bash
-npm install
-npm run dev
-```
-
-### Option 3: Direct Browser Opening
-Simply double-click `index.html` or open it with your favorite browser.
-
----
-
-## 🌐 Deployment
-
-The portfolio is completely static and optimized for zero-overhead deployment on:
-- **Vercel** (`vercel --prod`)
-- **Netlify** (Drag-and-drop or connect git repository)
-- **GitHub Pages** (Settings > Pages > Deploy from branch)
 
 ---
 
 ## 📄 License
 
 MIT © 2026 Solomon Kayode.
-

@@ -1,13 +1,13 @@
 /* ==========================================================================
    Solomon Kayode — Portfolio Stylesheet
-   Direct Implementation of Approved Design Mockup
-   Palette: Warm Ivory, Forest Green (#132B1E), Terracotta (#D97736)
+   Refined Design: Warm Ivory, Deep Forest Green (#132B1E), Terracotta (#D97736)
+   Clean, Modern, Fully Responsive
    ========================================================================== */
 
 @import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap');
 
 :root {
-  /* Colors from Mockup */
+  /* Color System */
   --bg-page: #F8F6F1;
   --bg-card: #FFFFFF;
   --bg-panel: #EFECE5;
@@ -24,9 +24,9 @@
   --text-light: #FFFFFF;
   
   --border-subtle: rgba(19, 43, 30, 0.08);
-  --border-light: rgba(19, 43, 30, 0.12);
+  --border-light: rgba(19, 43, 30, 0.14);
 
-  --font: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  --font: 'Plus Jakarta Sans', system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
   --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
 
   --container: 1040px;
@@ -79,13 +79,13 @@ button, input, textarea, select {
 }
 
 /* ==========================================================================
-   Header & Navigation Bar
+   Header & Navigation
    ========================================================================== */
 .site-header {
   position: sticky;
   top: 0;
   z-index: 100;
-  background: rgba(248, 246, 241, 0.94);
+  background: rgba(248, 246, 241, 0.95);
   backdrop-filter: blur(12px);
   -webkit-backdrop-filter: blur(12px);
   padding: 18px 0;
@@ -98,14 +98,22 @@ button, input, textarea, select {
   justify-content: space-between;
 }
 
+/* Text-only Brand Logo */
 .brand-link {
-  display: flex;
+  display: inline-flex;
   align-items: center;
 }
 
-.brand-img {
-  height: 28px;
-  width: auto;
+.brand-text {
+  font-size: 20px;
+  font-weight: 800;
+  color: var(--dark-green);
+  letter-spacing: -0.025em;
+  transition: opacity 0.15s ease;
+}
+
+.brand-link:hover .brand-text {
+  opacity: 0.85;
 }
 
 .nav-menu {
@@ -312,7 +320,7 @@ h1.hero-title {
 }
 
 /* ==========================================================================
-   Section Labels & Titles
+   Section Markers & Titles
    ========================================================================== */
 .section-marker {
   display: inline-flex;
@@ -350,61 +358,51 @@ p.section-subtext {
 }
 
 /* ==========================================================================
-   About Section
+   About Section (Clean Text-Based Editorial Layout)
    ========================================================================== */
 .about-section {
-  padding: 60px 0;
+  padding: 68px 0;
 }
 
-.about-grid {
+.about-card-editorial {
+  background: var(--bg-panel);
+  border-radius: var(--radius-lg);
+  padding: 48px 52px;
+}
+
+.about-lead-text {
+  font-size: 18px;
+  font-weight: 600;
+  color: var(--dark-green);
+  line-height: 1.6;
+  margin: 18px 0 20px;
+  max-width: 68ch;
+}
+
+.about-body-columns {
   display: grid;
-  grid-template-columns: 0.95fr 1.05fr;
-  gap: 48px;
-  align-items: center;
-}
-
-.about-photo-wrapper {
-  width: 100%;
-  border-top-left-radius: 120px;
-  border-top-right-radius: 120px;
-  border-bottom-left-radius: 18px;
-  border-bottom-right-radius: 18px;
-  overflow: hidden;
-  box-shadow: 0 6px 24px rgba(19, 43, 30, 0.06);
-}
-
-.about-photo-wrapper img {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  display: block;
-}
-
-.about-content {
-  display: flex;
-  flex-direction: column;
-}
-
-.about-body {
-  margin: 18px 0 24px;
-  display: flex;
-  flex-direction: column;
-  gap: 14px;
-}
-
-.about-body p {
-  font-size: 15px;
+  grid-template-columns: 1fr 1fr;
+  gap: 32px;
   color: var(--text-body);
-  line-height: 1.65;
+  font-size: 15px;
+  line-height: 1.75;
 }
 
-.about-body strong {
+.about-body-columns p {
+  margin-bottom: 16px;
+}
+
+.about-body-columns p:last-child {
+  margin-bottom: 0;
+}
+
+.about-body-columns strong {
   color: var(--dark-green);
   font-weight: 600;
 }
 
 /* ==========================================================================
-   My Services Section
+   My Services Section (4 Services 2x2 Grid)
    ========================================================================== */
 .services-section {
   padding: 60px 0;
@@ -420,14 +418,14 @@ p.section-subtext {
 .services-grid-cards {
   display: grid;
   grid-template-columns: repeat(2, 1fr);
-  gap: 14px;
+  gap: 16px;
 }
 
 .service-box {
   background: var(--bg-card);
   border: 1px solid var(--border-subtle);
   border-radius: var(--radius-md);
-  padding: 20px;
+  padding: 22px;
   display: flex;
   align-items: flex-start;
   gap: 14px;
@@ -442,8 +440,8 @@ p.section-subtext {
 }
 
 .service-icon-circle {
-  width: 40px;
-  height: 40px;
+  width: 42px;
+  height: 42px;
   border-radius: 50%;
   background: #E8F0EC;
   color: var(--dark-green);
@@ -454,21 +452,22 @@ p.section-subtext {
 }
 
 .service-icon-circle svg {
-  width: 18px;
-  height: 18px;
+  width: 20px;
+  height: 20px;
 }
 
 .service-info h3 {
-  font-size: 15px;
+  font-size: 15.5px;
   font-weight: 700;
   color: var(--dark-green);
-  margin-bottom: 4px;
+  margin-bottom: 5px;
+  line-height: 1.35;
 }
 
 .service-info p {
-  font-size: 13px;
-  color: var(--text-muted);
-  line-height: 1.45;
+  font-size: 13.5px;
+  color: var(--text-body);
+  line-height: 1.5;
 }
 
 /* ==========================================================================
@@ -522,7 +521,7 @@ p.section-subtext {
 }
 
 /* ==========================================================================
-   Selected Work Section (3 Polished Cards)
+   Selected Work Section (Functional Filtering)
    ========================================================================== */
 .projects-section {
   padding: 60px 0;
@@ -532,13 +531,48 @@ p.section-subtext {
   display: flex;
   align-items: flex-end;
   justify-content: space-between;
-  margin-bottom: 28px;
+  margin-bottom: 24px;
+  flex-wrap: wrap;
+  gap: 16px;
 }
 
+/* Functional Filter Pills */
+.project-filters {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: #ECE8DE;
+  padding: 4px;
+  border-radius: var(--radius-pill);
+}
+
+.filter-btn {
+  background: transparent;
+  color: var(--text-body);
+  border: none;
+  padding: 8px 18px;
+  border-radius: var(--radius-pill);
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.15s ease;
+}
+
+.filter-btn:hover:not(.active) {
+  color: var(--dark-green);
+  background: rgba(19, 43, 30, 0.05);
+}
+
+.filter-btn.active {
+  background: var(--dark-green);
+  color: #FFFFFF;
+}
+
+/* Project Cards Grid */
 .projects-card-grid {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
-  gap: 18px;
+  gap: 20px;
 }
 
 .project-card-item {
@@ -547,8 +581,12 @@ p.section-subtext {
   overflow: hidden;
   display: flex;
   flex-direction: column;
-  box-shadow: 0 4px 16px rgba(19, 43, 30, 0.08);
-  transition: transform 0.2s ease;
+  box-shadow: 0 4px 18px rgba(19, 43, 30, 0.08);
+  transition: transform 0.2s ease, opacity 0.25s ease;
+}
+
+.project-card-item.is-hidden {
+  display: none !important;
 }
 
 .project-card-item:hover {
@@ -567,7 +605,13 @@ p.section-subtext {
   width: 100%;
   height: 100%;
   object-fit: cover;
+  object-position: center;
   display: block;
+  transition: transform 0.35s ease;
+}
+
+.project-card-item:hover .project-card-thumb img {
+  transform: scale(1.03);
 }
 
 .badge-coming-soon {
@@ -576,11 +620,12 @@ p.section-subtext {
   left: 10px;
   background: #10B981;
   color: #FFFFFF;
-  padding: 3px 9px;
+  padding: 4px 10px;
   border-radius: var(--radius-pill);
   font-size: 11px;
   font-weight: 600;
-  letter-spacing: 0.02em;
+  letter-spacing: 0.03em;
+  z-index: 2;
 }
 
 .project-card-caption {
@@ -589,11 +634,26 @@ p.section-subtext {
   color: #FFFFFF;
 }
 
+.project-card-header-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 6px;
+}
+
 .project-card-caption h3 {
   font-size: 15px;
   font-weight: 700;
   color: #FFFFFF;
-  margin-bottom: 4px;
+}
+
+.project-category-tag {
+  font-size: 11px;
+  font-family: var(--font-mono);
+  color: var(--terracotta);
+  background: rgba(217, 119, 54, 0.15);
+  padding: 2px 7px;
+  border-radius: 4px;
 }
 
 .project-card-caption p {
@@ -603,8 +663,8 @@ p.section-subtext {
 }
 
 /* ==========================================================================
-   Get In Touch Section (Wide Panel Container)
-   ========================================================================== */
+   Get In Touch Section (Refined Form & Contact Details)
+   ========================================================================= */
 .contact-section {
   padding: 30px 0 60px;
 }
@@ -612,9 +672,9 @@ p.section-subtext {
 .contact-panel {
   background: var(--bg-panel);
   border-radius: var(--radius-lg);
-  padding: 40px;
+  padding: 42px;
   display: grid;
-  grid-template-columns: 0.9fr 1.1fr;
+  grid-template-columns: 0.85fr 1.15fr;
   gap: 40px;
   align-items: start;
 }
@@ -622,6 +682,50 @@ p.section-subtext {
 .contact-left-col {
   display: flex;
   flex-direction: column;
+}
+
+.contact-details-list {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  margin-top: 24px;
+}
+
+.contact-detail-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 13.5px;
+  color: var(--dark-green);
+}
+
+.detail-label {
+  font-weight: 700;
+  min-width: 52px;
+  color: var(--dark-green);
+}
+
+.detail-value {
+  font-family: var(--font-mono);
+  color: var(--text-body);
+}
+
+.btn-copy-mini {
+  background: #ECE8DE;
+  border: 1px solid var(--border-subtle);
+  border-radius: 4px;
+  padding: 2px 7px;
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--dark-green);
+  cursor: pointer;
+  margin-left: 6px;
+  transition: all 0.15s ease;
+}
+
+.btn-copy-mini:hover {
+  background: var(--dark-green);
+  color: #FFFFFF;
 }
 
 .contact-social-row {
@@ -680,7 +784,7 @@ p.section-subtext {
   fill: currentColor;
 }
 
-/* Form on Right */
+/* Contact Form */
 .contact-form-wrap {
   display: flex;
   flex-direction: column;
@@ -697,7 +801,7 @@ p.section-subtext {
   width: 100%;
   padding: 11px 14px;
   background: #FFFFFF;
-  border: 1px solid rgba(0, 0, 0, 0.06);
+  border: 1px solid rgba(0, 0, 0, 0.08);
   border-radius: var(--radius-sm);
   font-size: 13.5px;
   color: var(--dark-green);
@@ -712,6 +816,16 @@ p.section-subtext {
 
 .input-white::placeholder {
   color: #9AA39C;
+}
+
+.select-white {
+  appearance: none;
+  -webkit-appearance: none;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 12 12'%3E%3Cpath fill='%23132B1E' d='M2 4l4 4 4-4'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 14px center;
+  padding-right: 32px;
+  cursor: pointer;
 }
 
 textarea.input-white {
@@ -743,10 +857,11 @@ textarea.input-white {
 
 .form-alert {
   margin-top: 8px;
-  padding: 10px 14px;
+  padding: 12px 14px;
   border-radius: var(--radius-sm);
   font-size: 13px;
   display: none;
+  line-height: 1.5;
 }
 
 .form-alert.success {
@@ -754,6 +869,13 @@ textarea.input-white {
   background: #D1FAE5;
   color: #065F46;
   border: 1px solid #A7F3D0;
+}
+
+.form-alert.error {
+  display: block;
+  background: #FEE2E2;
+  color: #991B1B;
+  border: 1px solid #FCA5A5;
 }
 
 /* ==========================================================================
@@ -779,9 +901,11 @@ textarea.input-white {
   align-items: center;
 }
 
-.footer-brand img {
-  height: 26px;
-  width: auto;
+.footer-brand-text {
+  font-size: 19px;
+  font-weight: 800;
+  color: #FFFFFF;
+  letter-spacing: -0.025em;
 }
 
 .footer-copyright {
@@ -806,7 +930,7 @@ textarea.input-white {
 }
 
 /* ==========================================================================
-   Responsive Adaptations
+   Responsive Breakpoints
    ========================================================================== */
 @media (max-width: 900px) {
   .hero-grid {
@@ -814,9 +938,13 @@ textarea.input-white {
     gap: 32px;
   }
 
-  .about-grid {
+  .about-body-columns {
     grid-template-columns: 1fr;
-    gap: 32px;
+    gap: 16px;
+  }
+
+  .about-card-editorial {
+    padding: 36px 28px;
   }
 
   .services-layout {
