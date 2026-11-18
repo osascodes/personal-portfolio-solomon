@@ -1,0 +1,29 @@
+{
+  "name": "solomon-kayode-portfolio",
+  "version": "1.0.0",
+  "description": "Professional personal portfolio website for Solomon Kayode, Full-Stack Developer",
+  "main": "index.html",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "serve": "npx serve ."
+  },
+  "keywords": [
+    "portfolio",
+    "full-stack-developer",
+    "solomon-kayode",
+    "web-developer",
+    "react",
+    "nextjs",
+    "nodejs",
+    "wordpress",
+    "woocommerce"
+  ],
+  "author": "Solomon Kayode",
+  "license": "MIT",
+  "devDependencies": {
+    "vite": "^6.0.0"
+  }
+}

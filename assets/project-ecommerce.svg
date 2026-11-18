@@ -1,0 +1,140 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+  <defs>
+    <linearGradient id="ecomBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B132B"/>
+      <stop offset="100%" stop-color="#030712"/>
+    </linearGradient>
+    <linearGradient id="cartAccent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#10B981"/>
+      <stop offset="100%" stop-color="#059669"/>
+    </linearGradient>
+    <linearGradient id="prodGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1E293B"/>
+      <stop offset="100%" stop-color="#111827"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Background Canvas -->
+  <rect width="800" height="500" rx="16" fill="url(#ecomBg)"/>
+  <rect x="0.5" y="0.5" width="799" height="499" rx="15.5" fill="none" stroke="rgba(255,255,255,0.08)"/>
+
+  <!-- Browser Frame Top Bar -->
+  <rect width="800" height="44" rx="16" fill="#1E293B" opacity="0.6"/>
+  <circle cx="28" cy="22" r="5" fill="#EF4444" opacity="0.8"/>
+  <circle cx="44" cy="22" r="5" fill="#F59E0B" opacity="0.8"/>
+  <circle cx="60" cy="22" r="5" fill="#10B981" opacity="0.8"/>
+  <rect x="90" y="12" width="280" height="20" rx="6" fill="#0F172A" opacity="0.7"/>
+  <text x="105" y="26" font-family="'JetBrains Mono', monospace" font-size="11" fill="#64748B">solomon-kayode.dev/projects/ecommerce</text>
+
+  <!-- Store Header Bar -->
+  <rect x="40" y="65" width="460" height="48" rx="8" fill="#141E33" stroke="rgba(255,255,255,0.06)"/>
+  <text x="56" y="94" font-family="'Plus Jakarta Sans', sans-serif" font-size="15" font-weight="800" fill="#F8FAFC">AURA <tspan fill="#10B981">STORE</tspan></text>
+  <rect x="180" y="75" width="180" height="28" rx="6" fill="#0D1527"/>
+  <text x="200" y="93" font-family="'Plus Jakarta Sans', sans-serif" font-size="11" fill="#64748B">Search collections...</text>
+  <rect x="375" y="75" width="110" height="28" rx="6" fill="#10B981" opacity="0.15"/>
+  <text x="430" y="93" font-family="'Plus Jakarta Sans', sans-serif" font-size="11" font-weight="600" fill="#34D399" text-anchor="middle">All Categories ▾</text>
+
+  <!-- Product Grid: 4 items (2x2) -->
+  <!-- Product 1 -->
+  <rect x="40" y="128" width="220" height="165" rx="10" fill="url(#prodGrad)" stroke="rgba(255,255,255,0.06)"/>
+  <rect x="52" y="140" width="196" height="85" rx="6" fill="#0F172A"/>
+  <circle cx="150" cy="182" r="28" fill="#38BDF8" opacity="0.15"/>
+  <!-- Minimalist headset icon -->
+  <path d="M 132 186 C 132 172 168 172 168 186 M 130 182 L 130 196 M 170 182 L 170 196" fill="none" stroke="#38BDF8" stroke-width="2.5" stroke-linecap="round"/>
+  <text x="54" y="244" font-family="'Plus Jakarta Sans', sans-serif" font-size="12" font-weight="700" fill="#F8FAFC">Acoustic Pro Headset</text>
+  <text x="54" y="260" font-family="'Plus Jakarta Sans', sans-serif" font-size="11" fill="#94A3B8">Lossless Wireless Audio</text>
+  <text x="54" y="280" font-family="'Plus Jakarta Sans', sans-serif" font-size="13" font-weight="800" fill="#34D399">$249.00</text>
+  <rect x="195" y="262" width="53" height="22" rx="4" fill="#10B981"/>
+  <text x="221" y="277" font-family="'Plus Jakarta Sans', sans-serif" font-size="10" font-weight="700" fill="#0B132B" text-anchor="middle">+ Add</text>
+
+  <!-- Product 2 -->
+  <rect x="280" y="128" width="220" height="165" rx="10" fill="url(#prodGrad)" stroke="rgba(255,255,255,0.06)"/>
+  <rect x="292" y="140" width="196" height="85" rx="6" fill="#0F172A"/>
+  <circle cx="390" cy="182" r="28" fill="#A855F7" opacity="0.15"/>
+  <!-- Minimalist watch icon -->
+  <circle cx="390" cy="182" r="16" fill="none" stroke="#C084FC" stroke-width="2.2"/>
+  <line x1="390" y1="172" x2="390" y2="182" stroke="#C084FC" stroke-width="2" stroke-linecap="round"/>
+  <line x1="390" y1="182" x2="397" y2="186" stroke="#C084FC" stroke-width="2" stroke-linecap="round"/>
+  <text x="294" y="244" font-family="'Plus Jakarta Sans', sans-serif" font-size="12" font-weight="700" fill="#F8FAFC">Titan Chrono Smartwatch</text>
+  <text x="294" y="260" font-family="'Plus Jakarta Sans', sans-serif" font-size="11" fill="#94A3B8">Sapphire Glass · Titanium</text>
+  <text x="294" y="280" font-family="'Plus Jakarta Sans', sans-serif" font-size="13" font-weight="800" fill="#34D399">$389.00</text>
+  <rect x="435" y="262" width="53" height="22" rx="4" fill="#10B981"/>
+  <text x="461" y="277" font-family="'Plus Jakarta Sans', sans-serif" font-size="10" font-weight="700" fill="#0B132B" text-anchor="middle">+ Add</text>
+
+  <!-- Product 3 -->
+  <rect x="40" y="310" width="220" height="165" rx="10" fill="url(#prodGrad)" stroke="rgba(255,255,255,0.06)"/>
+  <rect x="52" y="322" width="196" height="85" rx="6" fill="#0F172A"/>
+  <rect x="135" y="345" width="30" height="38" rx="4" fill="none" stroke="#F59E0B" stroke-width="2"/>
+  <circle cx="150" cy="374" r="2" fill="#F59E0B"/>
+  <text x="54" y="426" font-family="'Plus Jakarta Sans', sans-serif" font-size="12" font-weight="700" fill="#F8FAFC">Minimalist Power Core</text>
+  <text x="54" y="442" font-family="'Plus Jakarta Sans', sans-serif" font-size="11" fill="#94A3B8">65W GaN Fast Charger</text>
+  <text x="54" y="462" font-family="'Plus Jakarta Sans', sans-serif" font-size="13" font-weight="800" fill="#34D399">$79.00</text>
+  <rect x="195" y="444" width="53" height="22" rx="4" fill="#10B981"/>
+  <text x="221" y="459" font-family="'Plus Jakarta Sans', sans-serif" font-size="10" font-weight="700" fill="#0B132B" text-anchor="middle">+ Add</text>
+
+  <!-- Product 4 -->
+  <rect x="280" y="310" width="220" height="165" rx="10" fill="url(#prodGrad)" stroke="rgba(255,255,255,0.06)"/>
+  <rect x="292" y="322" width="196" height="85" rx="6" fill="#0F172A"/>
+  <!-- Minimalist keyboard icon -->
+  <rect x="365" y="352" width="50" height="26" rx="4" fill="none" stroke="#38BDF8" stroke-width="2"/>
+  <line x1="375" y1="360" x2="405" y2="360" stroke="#38BDF8" stroke-width="1.5"/>
+  <line x1="375" y1="368" x2="405" y2="368" stroke="#38BDF8" stroke-width="1.5"/>
+  <text x="294" y="426" font-family="'Plus Jakarta Sans', sans-serif" font-size="12" font-weight="700" fill="#F8FAFC">Mechanical Studio 65%</text>
+  <text x="294" y="442" font-family="'Plus Jakarta Sans', sans-serif" font-size="11" fill="#94A3B8">Linear Silent Yellow Switches</text>
+  <text x="294" y="462" font-family="'Plus Jakarta Sans', sans-serif" font-size="13" font-weight="800" fill="#34D399">$165.00</text>
+  <rect x="435" y="444" width="53" height="22" rx="4" fill="#10B981"/>
+  <text x="461" y="459" font-family="'Plus Jakarta Sans', sans-serif" font-size="10" font-weight="700" fill="#0B132B" text-anchor="middle">+ Add</text>
+
+  <!-- Slide-out Cart Sidebar (Right Side) -->
+  <rect x="525" y="65" width="235" height="410" rx="12" fill="#0E1626" stroke="rgba(16,185,129,0.3)" stroke-width="1.5"/>
+  
+  <!-- Cart Header -->
+  <text x="545" y="98" font-family="'Plus Jakarta Sans', sans-serif" font-size="14" font-weight="800" fill="#F8FAFC">Your Bag (2)</text>
+  <rect x="715" y="85" width="26" height="20" rx="4" fill="#1E293B"/>
+  <text x="728" y="99" font-family="monospace" font-size="11" fill="#94A3B8" text-anchor="middle">✕</text>
+
+  <!-- Cart Item 1 -->
+  <g transform="translate(545, 120)">
+    <rect width="195" height="66" rx="8" fill="#152033" stroke="rgba(255,255,255,0.04)"/>
+    <rect x="8" y="8" width="50" height="50" rx="4" fill="#0F172A"/>
+    <text x="68" y="26" font-family="'Plus Jakarta Sans', sans-serif" font-size="11" font-weight="700" fill="#F8FAFC">Titan Chrono</text>
+    <text x="68" y="42" font-family="'Plus Jakarta Sans', sans-serif" font-size="10" fill="#64748B">Qty: 1 · Space Black</text>
+    <text x="68" y="56" font-family="'Plus Jakarta Sans', sans-serif" font-size="11" font-weight="700" fill="#34D399">$389.00</text>
+  </g>
+
+  <!-- Cart Item 2 -->
+  <g transform="translate(545, 196)">
+    <rect width="195" height="66" rx="8" fill="#152033" stroke="rgba(255,255,255,0.04)"/>
+    <rect x="8" y="8" width="50" height="50" rx="4" fill="#0F172A"/>
+    <text x="68" y="26" font-family="'Plus Jakarta Sans', sans-serif" font-size="11" font-weight="700" fill="#F8FAFC">Power Core 65W</text>
+    <text x="68" y="42" font-family="'Plus Jakarta Sans', sans-serif" font-size="10" fill="#64748B">Qty: 1 · Glacier White</text>
+    <text x="68" y="56" font-family="'Plus Jakarta Sans', sans-serif" font-size="11" font-weight="700" fill="#34D399">$79.00</text>
+  </g>
+
+  <!-- Coupon code mockup -->
+  <rect x="545" y="278" width="195" height="32" rx="6" fill="#152033" stroke="rgba(255,255,255,0.06)"/>
+  <text x="560" y="298" font-family="'Plus Jakarta Sans', sans-serif" font-size="10" fill="#64748B">PROMO: LAUNCH20</text>
+  <text x="725" y="298" font-family="'Plus Jakarta Sans', sans-serif" font-size="10" font-weight="700" fill="#10B981" text-anchor="end">Applied -20%</text>
+
+  <!-- Totals -->
+  <g transform="translate(545, 330)">
+    <text x="0" y="14" font-family="'Plus Jakarta Sans', sans-serif" font-size="11" fill="#94A3B8">Subtotal</text>
+    <text x="195" y="14" font-family="'Plus Jakarta Sans', sans-serif" font-size="11" fill="#F8FAFC" text-anchor="end">$468.00</text>
+
+    <text x="0" y="32" font-family="'Plus Jakarta Sans', sans-serif" font-size="11" fill="#94A3B8">Discount (20%)</text>
+    <text x="195" y="32" font-family="'Plus Jakarta Sans', sans-serif" font-size="11" fill="#34D399" text-anchor="end">-$93.60</text>
+
+    <line x1="0" y1="42" x2="195" y2="42" stroke="rgba(255,255,255,0.08)"/>
+
+    <text x="0" y="60" font-family="'Plus Jakarta Sans', sans-serif" font-size="13" font-weight="800" fill="#F8FAFC">Total</text>
+    <text x="195" y="60" font-family="'Plus Jakarta Sans', sans-serif" font-size="14" font-weight="800" fill="#34D399" text-anchor="end">$374.40</text>
+  </g>
+
+  <!-- Checkout Button -->
+  <rect x="545" y="415" width="195" height="42" rx="8" fill="url(#cartAccent)"/>
+  <text x="642" y="441" font-family="'Plus Jakarta Sans', sans-serif" font-size="12" font-weight="800" fill="#0B132B" text-anchor="middle">Proceed to Checkout →</text>
+
+  <!-- Watermark Coming Soon Badge -->
+  <rect x="610" y="55" width="135" height="26" rx="6" fill="rgba(16, 185, 129, 0.9)"/>
+  <text x="677" y="72" font-family="'Plus Jakarta Sans', sans-serif" font-size="11" font-weight="800" fill="#0A0D14" text-anchor="middle" letter-spacing="1">COMING SOON</text>
+</svg>

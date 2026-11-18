@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+  <defs>
+    <linearGradient id="hotelBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0F172A"/>
+      <stop offset="100%" stop-color="#020617"/>
+    </linearGradient>
+    <linearGradient id="hotelAccent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#F59E0B"/>
+      <stop offset="100%" stop-color="#D97706"/>
+    </linearGradient>
+    <linearGradient id="suiteGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1E293B"/>
+      <stop offset="100%" stop-color="#0F172A"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Background Canvas -->
+  <rect width="800" height="500" rx="16" fill="url(#hotelBg)"/>
+  <rect x="0.5" y="0.5" width="799" height="499" rx="15.5" fill="none" stroke="rgba(255,255,255,0.08)"/>
+
+  <!-- Browser Frame Top Bar -->
+  <rect width="800" height="44" rx="16" fill="#1E293B" opacity="0.6"/>
+  <circle cx="28" cy="22" r="5" fill="#EF4444" opacity="0.8"/>
+  <circle cx="44" cy="22" r="5" fill="#F59E0B" opacity="0.8"/>
+  <circle cx="60" cy="22" r="5" fill="#10B981" opacity="0.8"/>
+  <rect x="90" y="12" width="280" height="20" rx="6" fill="#0F172A" opacity="0.7"/>
+  <text x="105" y="26" font-family="'JetBrains Mono', monospace" font-size="11" fill="#64748B">solomon-kayode.dev/projects/hotel</text>
+
+  <!-- Hotel Hero Mockup Header -->
+  <rect x="40" y="70" width="720" height="190" rx="12" fill="url(#suiteGrad)" stroke="rgba(255,255,255,0.06)"/>
+  
+  <!-- Architectural line art inside hero -->
+  <path d="M 60 220 L 160 110 L 260 220 Z" fill="none" stroke="#F59E0B" stroke-width="1.5" opacity="0.3"/>
+  <path d="M 180 220 L 300 90 L 420 220 Z" fill="none" stroke="#F59E0B" stroke-width="1.5" opacity="0.4"/>
+  <circle cx="240" cy="110" r="28" fill="#F59E0B" opacity="0.12"/>
+
+  <!-- Hero Text & Badges -->
+  <rect x="70" y="95" width="130" height="24" rx="12" fill="rgba(245, 158, 11, 0.15)"/>
+  <text x="135" y="111" font-family="'Plus Jakarta Sans', sans-serif" font-size="11" font-weight="700" fill="#FBBF24" text-anchor="middle" letter-spacing="0.5">LUXURY RESORT &amp; SPA</text>
+  
+  <text x="70" y="152" font-family="'Plus Jakarta Sans', sans-serif" font-size="24" font-weight="800" fill="#F8FAFC">Azure Horizon Suites</text>
+  <text x="70" y="178" font-family="'Plus Jakarta Sans', sans-serif" font-size="13" fill="#94A3B8">Experience panoramic ocean views with bespoke concierge &amp; private dining.</text>
+
+  <!-- Floating Booking Bar -->
+  <rect x="70" y="225" width="660" height="64" rx="10" fill="#0A0F1D" stroke="rgba(255,255,255,0.12)" stroke-width="1.2"/>
+  
+  <!-- Field 1: Check-in / Check-out -->
+  <g transform="translate(90, 237)">
+    <text x="0" y="13" font-family="'Plus Jakarta Sans', sans-serif" font-size="10" fill="#64748B" font-weight="600">DATES</text>
+    <text x="0" y="32" font-family="'Plus Jakarta Sans', sans-serif" font-size="12" fill="#F8FAFC" font-weight="700">Oct 12 — Oct 18</text>
+  </g>
+  <line x1="240" y1="240" x2="240" y2="275" stroke="rgba(255,255,255,0.1)"/>
+
+  <!-- Field 2: Room Type -->
+  <g transform="translate(260, 237)">
+    <text x="0" y="13" font-family="'Plus Jakarta Sans', sans-serif" font-size="10" fill="#64748B" font-weight="600">SUITE SELECTION</text>
+    <text x="0" y="32" font-family="'Plus Jakarta Sans', sans-serif" font-size="12" fill="#F8FAFC" font-weight="700">Penthouse Ocean Suite</text>
+  </g>
+  <line x1="440" y1="240" x2="440" y2="275" stroke="rgba(255,255,255,0.1)"/>
+
+  <!-- Field 3: Guests -->
+  <g transform="translate(460, 237)">
+    <text x="0" y="13" font-family="'Plus Jakarta Sans', sans-serif" font-size="10" fill="#64748B" font-weight="600">OCCUPANCY</text>
+    <text x="0" y="32" font-family="'Plus Jakarta Sans', sans-serif" font-size="12" fill="#F8FAFC" font-weight="700">2 Adults, 1 Child</text>
+  </g>
+
+  <!-- Button: Check Availability -->
+  <rect x="585" y="237" width="130" height="40" rx="8" fill="url(#hotelAccent)"/>
+  <text x="650" y="262" font-family="'Plus Jakarta Sans', sans-serif" font-size="12" font-weight="700" fill="#0A0F1D" text-anchor="middle">Check Rates</text>
+
+  <!-- Bottom Room Cards Grid -->
+  <!-- Card 1 -->
+  <rect x="40" y="315" width="225" height="150" rx="10" fill="#131C2E" stroke="rgba(255,255,255,0.06)"/>
+  <rect x="52" y="327" width="201" height="68" rx="6" fill="#1E293B"/>
+  <path d="M 65 375 L 105 345 L 145 375 L 185 340 L 235 375" fill="none" stroke="#F59E0B" stroke-width="1.2" opacity="0.4"/>
+  <text x="52" y="415" font-family="'Plus Jakarta Sans', sans-serif" font-size="13" font-weight="700" fill="#F8FAFC">Presidential Villa</text>
+  <text x="52" y="432" font-family="'Plus Jakarta Sans', sans-serif" font-size="11" fill="#94A3B8">Private Infinity Pool · 24h Butler</text>
+  <text x="52" y="452" font-family="'Plus Jakarta Sans', sans-serif" font-size="12" font-weight="700" fill="#FBBF24">$450 <tspan font-size="10" fill="#64748B" font-weight="400">/ night</tspan></text>
+
+  <!-- Card 2 -->
+  <rect x="288" y="315" width="224" height="150" rx="10" fill="#131C2E" stroke="rgba(255,255,255,0.06)"/>
+  <rect x="300" y="327" width="200" height="68" rx="6" fill="#1E293B"/>
+  <circle cx="340" cy="360" r="14" fill="#3B82F6" opacity="0.2"/>
+  <path d="M 315 375 L 350 350 L 385 375 L 430 345 L 485 375" fill="none" stroke="#38BDF8" stroke-width="1.2" opacity="0.4"/>
+  <text x="300" y="415" font-family="'Plus Jakarta Sans', sans-serif" font-size="13" font-weight="700" fill="#F8FAFC">Oceanfront King Deluxe</text>
+  <text x="300" y="432" font-family="'Plus Jakarta Sans', sans-serif" font-size="11" fill="#94A3B8">Panoramic Balcony · Marble Spa</text>
+  <text x="300" y="452" font-family="'Plus Jakarta Sans', sans-serif" font-size="12" font-weight="700" fill="#FBBF24">$320 <tspan font-size="10" fill="#64748B" font-weight="400">/ night</tspan></text>
+
+  <!-- Card 3 -->
+  <rect x="535" y="315" width="225" height="150" rx="10" fill="#131C2E" stroke="rgba(255,255,255,0.06)"/>
+  <rect x="547" y="327" width="201" height="68" rx="6" fill="#1E293B"/>
+  <path d="M 560 375 L 610 340 L 660 375 L 700 355 L 735 375" fill="none" stroke="#10B981" stroke-width="1.2" opacity="0.4"/>
+  <text x="547" y="415" font-family="'Plus Jakarta Sans', sans-serif" font-size="13" font-weight="700" fill="#F8FAFC">Sunset Garden Pavilion</text>
+  <text x="547" y="432" font-family="'Plus Jakarta Sans', sans-serif" font-size="11" fill="#94A3B8">Botanical Courtyard · King Bed</text>
+  <text x="547" y="452" font-family="'Plus Jakarta Sans', sans-serif" font-size="12" font-weight="700" fill="#FBBF24">$280 <tspan font-size="10" fill="#64748B" font-weight="400">/ night</tspan></text>
+
+  <!-- Watermark Coming Soon Badge -->
+  <rect x="610" y="55" width="135" height="26" rx="6" fill="rgba(245, 158, 11, 0.9)"/>
+  <text x="677" y="72" font-family="'Plus Jakarta Sans', sans-serif" font-size="11" font-weight="800" fill="#0A0D14" text-anchor="middle" letter-spacing="1">COMING SOON</text>
+</svg>

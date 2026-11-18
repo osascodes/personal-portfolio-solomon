@@ -1,0 +1,46 @@
+/**
+ * Solomon Kayode — Full-Stack Developer Portfolio
+ * Main Stylesheet Entrypoint
+ */
+
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap');
+
+@import url('variables.css');
+@import url('base.css');
+@import url('components.css');
+@import url('layout.css');
+@import url('responsive.css');
+
+/* ==========================================================================
+   Interactive Scroll Animations & Micro-Interactions
+   ========================================================================== */
+.reveal-on-scroll {
+  opacity: 0;
+  transform: translateY(24px);
+  transition: opacity 0.6s cubic-bezier(0.16, 1, 0.3, 1), transform 0.6s cubic-bezier(0.16, 1, 0.3, 1);
+  will-change: opacity, transform;
+}
+
+.reveal-on-scroll.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Stagger delay helpers */
+.delay-1 { transition-delay: 100ms; }
+.delay-2 { transition-delay: 200ms; }
+.delay-3 { transition-delay: 300ms; }
+.delay-4 { transition-delay: 400ms; }
+.delay-5 { transition-delay: 500ms; }
+
+/* Interactive Tech Card filtering transitions */
+.tech-card.is-hidden {
+  display: none !important;
+}
+
+.tech-card.is-filtered-out {
+  opacity: 0.15;
+  filter: grayscale(80%);
+  pointer-events: none;
+  transform: scale(0.96);
+}
