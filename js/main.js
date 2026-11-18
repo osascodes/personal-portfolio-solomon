@@ -1,119 +1,76 @@
 /**
- * Main JavaScript Application Entrypoint
- * Solomon Kayode Portfolio
+ * Solomon Kayode — Portfolio Scripts
+ * Simple, fast, and zero fluff.
  */
 
-import { initDeveloperConsole } from './console.js';
-import { initContactSystem } from './contact.js';
-import { initScrollAnimations } from './animations.js';
-
 document.addEventListener('DOMContentLoaded', () => {
-  // 1. Initialize sub-systems
-  initDeveloperConsole();
-  initContactSystem();
-  initScrollAnimations();
+  // 1. Mobile Menu Toggle
+  const menuBtn = document.getElementById('menuBtn');
+  const mobileMenu = document.getElementById('mobileMenu');
 
-  // 2. Mobile Navigation Drawer Handling
-  const navToggleBtn = document.getElementById('navToggleBtn');
-  const mobileNavDrawer = document.getElementById('mobileNavDrawer');
-  const mobileNavLinks = document.querySelectorAll('#mobileNavDrawer .nav-link');
+  if (menuBtn && mobileMenu) {
+    menuBtn.addEventListener('click', () => {
+      const isOpen = mobileMenu.classList.toggle('open');
+      menuBtn.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+    });
 
-  if (navToggleBtn && mobileNavDrawer) {
-    const toggleDrawer = () => {
-      const isOpen = mobileNavDrawer.classList.toggle('open');
-      navToggleBtn.classList.toggle('is-active', isOpen);
-      navToggleBtn.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
-      document.body.style.overflow = isOpen ? 'hidden' : '';
-    };
-
-    navToggleBtn.addEventListener('click', toggleDrawer);
-
-    // Close when clicking any link
-    mobileNavLinks.forEach(link => {
+    mobileMenu.querySelectorAll('a').forEach(link => {
       link.addEventListener('click', () => {
-        if (mobileNavDrawer.classList.contains('open')) {
-          toggleDrawer();
-        }
+        mobileMenu.classList.remove('open');
+        menuBtn.setAttribute('aria-expanded', 'false');
       });
     });
+  }
 
-    // Close on Escape key
-    document.addEventListener('keydown', (e) => {
-      if (e.key === 'Escape' && mobileNavDrawer.classList.contains('open')) {
-        toggleDrawer();
-      }
+  // 2. Email Copy Button
+  const copyBtn = document.getElementById('copyEmailBtn');
+  if (copyBtn) {
+    copyBtn.addEventListener('click', () => {
+      const email = 'solomonkayode.dev@gmail.com';
+      navigator.clipboard.writeText(email).then(() => {
+        const originalText = copyBtn.textContent;
+        copyBtn.textContent = 'Copied!';
+        setTimeout(() => {
+          copyBtn.textContent = originalText;
+        }, 2200);
+      });
     });
   }
 
-  // 3. Interactive Technology Matrix Filter
-  const filterButtons = document.querySelectorAll('.tech-filter-btn');
-  const techCards = document.querySelectorAll('.tech-card');
-  const techSearchInput = document.getElementById('techSearchInput');
+  // 3. Contact Form Submission
+  const form = document.getElementById('contactForm');
+  const feedback = document.getElementById('formFeedback');
 
-  function filterTechItems(category = 'all', searchQuery = '') {
-    const query = searchQuery.trim().toLowerCase();
+  if (form && feedback) {
+    form.addEventListener('submit', (e) => {
+      e.preventDefault();
 
-    techCards.forEach(card => {
-      const cardCategory = card.getAttribute('data-category') || '';
-      const cardName = (card.getAttribute('data-name') || '').toLowerCase();
-      const cardDesc = (card.querySelector('.tech-card-desc')?.textContent || '').toLowerCase();
+      const name = form.querySelector('[name="name"]').value.trim();
+      const email = form.querySelector('[name="email"]').value.trim();
+      const service = form.querySelector('[name="service"]').value;
+      const message = form.querySelector('[name="message"]').value.trim();
 
-      const matchesCategory = (category === 'all' || cardCategory === category);
-      const matchesSearch = (!query || cardName.includes(query) || cardDesc.includes(query));
-
-      if (matchesCategory && matchesSearch) {
-        card.classList.remove('is-hidden');
-      } else {
-        card.classList.add('is-hidden');
-      }
-    });
-  }
-
-  let activeCategory = 'all';
-
-  filterButtons.forEach(btn => {
-    btn.addEventListener('click', () => {
-      filterButtons.forEach(b => b.classList.remove('active'));
-      btn.classList.add('active');
-      activeCategory = btn.getAttribute('data-filter') || 'all';
-      filterTechItems(activeCategory, techSearchInput ? techSearchInput.value : '');
-    });
-  });
-
-  if (techSearchInput) {
-    techSearchInput.addEventListener('input', (e) => {
-      filterTechItems(activeCategory, e.target.value);
-    });
-  }
-
-  // 4. Update dynamic copyright year if present
-  const yearEl = document.getElementById('currentYear');
-  if (yearEl) {
-    yearEl.textContent = new Date().getFullYear();
-  }
-
-  // 5. Smooth scroll with header offset
-  document.querySelectorAll('a[href^="#"]').forEach(anchor => {
-    anchor.addEventListener('click', function(e) {
-      const targetId = this.getAttribute('href');
-      if (targetId === '#' || targetId === '#top') {
-        e.preventDefault();
-        window.scrollTo({ top: 0, behavior: 'smooth' });
+      if (!name || !email || !message) {
+        alert('Please fill in your name, email, and message.');
         return;
       }
 
-      const targetEl = document.querySelector(targetId);
-      if (targetEl) {
-        e.preventDefault();
-        const headerOffset = 90;
-        const elementPosition = targetEl.getBoundingClientRect().top;
-        const offsetPosition = elementPosition + window.pageYOffset - headerOffset;
+      // Pre-filled WhatsApp link for instant continuation
+      const whatsappText = encodeURIComponent(
+        `Hello Solomon! My name is ${name}.\nI am inquiring about: ${service}.\nMessage: ${message}`
+      );
+      const waUrl = `https://wa.me/2348000000000?text=${whatsappText}`;
 
-        window.scrollTo({
-          top: offsetPosition,
-          behavior: 'smooth'
-        });
-      }
+      // Show clean confirmation
+      feedback.className = 'form-feedback success';
+      feedback.innerHTML = `
+        <strong>Thank you, ${name}!</strong> Your message has been received. Solomon will reply to <em>${email}</em> shortly.<br />
+        <a href="${waUrl}" target="_blank" rel="noopener noreferrer" style="display:inline-block; margin-top:8px; color:#22C55E; font-weight:600; text-decoration:underline;">
+          Click here to also send this via WhatsApp &rarr;
+        </a>
+      `;
+
+      form.reset();
     });
-  });
+  }
 });
