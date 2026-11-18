@@ -5,21 +5,21 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   
   <title>Solomon Kayode — Full-Stack Developer</title>
-  <meta name="description" content="Solomon Kayode is a Full-Stack Developer with a Computer Science background, building fast websites, custom web applications, and WordPress/WooCommerce solutions." />
+  <meta name="description" content="Solomon Kayode is a Full-Stack Developer and Computer Science graduate, helping individuals and businesses build modern, fast and scalable web solutions." />
   <meta name="author" content="Solomon Kayode" />
   <link rel="canonical" href="https://solomon-kayode.dev/" />
 
   <!-- Open Graph -->
   <meta property="og:type" content="website" />
   <meta property="og:title" content="Solomon Kayode — Full-Stack Developer" />
-  <meta property="og:description" content="Computer Science background. Building fast websites, web apps, and online stores." />
+  <meta property="og:description" content="Turning Ideas into Powerful Websites. Computer Science graduate building modern, fast and scalable web solutions." />
   <meta property="og:image" content="assets/og-preview.svg" />
   <meta property="twitter:card" content="summary_large_image" />
 
   <!-- Favicon -->
   <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
 
-  <!-- Styles -->
+  <!-- Stylesheet -->
   <link rel="stylesheet" href="css/styles.css" />
 
   <!-- Structured Data -->
@@ -32,43 +32,47 @@
     "url": "https://solomon-kayode.dev/",
     "email": "solomonkayode.dev@gmail.com",
     "alumniOf": "Computer Science Graduate",
-    "knowsAbout": ["Full-Stack Web Development", "React", "Next.js", "Node.js", "Express.js", "Supabase", "MongoDB", "MySQL", "WordPress", "WooCommerce"]
+    "knowsAbout": ["Full-Stack Web Development", "React", "Next.js", "Node.js", "Express.js", "WordPress", "WooCommerce", "Supabase", "MySQL", "MongoDB"]
   }
   </script>
 </head>
 <body id="top">
 
   <!-- ==========================================================================
-       Header / Navigation
+       Header / Navigation Bar
        ========================================================================== -->
-  <header class="site-nav">
+  <header class="site-header">
     <div class="wrap nav-row">
-      <a href="#top" class="brand">
-        <span class="brand-dot"></span>
-        <span>Solomon Kayode</span>
-        <span class="brand-role">/ Full-Stack</span>
+      <a href="#top" class="brand-link" aria-label="Solomon Kayode Homepage">
+        <img src="assets/sk-logo.svg" alt="Solomon Kayode" class="brand-img" />
       </a>
 
-      <nav class="nav-links">
-        <a href="#about">About</a>
-        <a href="#services">Services</a>
-        <a href="#stack">Stack</a>
-        <a href="#projects">Work</a>
-        <a href="#contact" class="nav-cta">Let's Talk</a>
+      <nav class="nav-menu">
+        <a href="#top" class="nav-link active">Home</a>
+        <a href="#about" class="nav-link">About</a>
+        <a href="#services" class="nav-link">Services</a>
+        <a href="#projects" class="nav-link">Projects</a>
+        <a href="#stack" class="nav-link">Technologies</a>
+        <a href="#contact" class="nav-link">Contact</a>
       </nav>
 
-      <button type="button" class="menu-btn" id="menuBtn" aria-label="Toggle navigation menu" aria-expanded="false">
+      <a href="#contact" class="btn-nav-talk">
+        <span>Let's Talk &rarr;</span>
+      </a>
+
+      <button type="button" class="menu-toggle" id="menuToggle" aria-label="Toggle navigation menu" aria-expanded="false">
         <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
       </button>
     </div>
 
     <!-- Mobile Drawer -->
-    <div class="wrap mobile-menu" id="mobileMenu">
+    <div class="wrap mobile-drawer" id="mobileDrawer">
+      <a href="#top">Home</a>
       <a href="#about">About</a>
       <a href="#services">Services</a>
-      <a href="#stack">Stack</a>
-      <a href="#projects">Work</a>
-      <a href="#contact" style="color: var(--cobalt-light); font-weight: 600;">Let's Talk &rarr;</a>
+      <a href="#projects">Projects</a>
+      <a href="#stack">Technologies</a>
+      <a href="#contact" style="color: var(--dark-green); font-weight: 700;">Let's Talk &rarr;</a>
     </div>
   </header>
 
@@ -76,344 +80,336 @@
     <!-- ==========================================================================
          Hero Section
          ========================================================================== -->
-    <section class="hero">
-      <div class="wrap">
-        <div class="hero-status">
-          <span class="status-pulse"></span>
-          <span>Available for client projects</span>
-        </div>
-
-        <h1>Full-stack developer building fast websites, web apps, and online stores.</h1>
-
-        <p class="hero-sub">
-          I'm <strong>Solomon Kayode</strong>. With an academic background in <strong>Computer Science</strong>, I build clean, reliable digital solutions — from custom React and Next.js applications to high-converting WordPress and WooCommerce setups.
-        </p>
-
-        <div class="hero-actions">
-          <a href="#projects" class="btn btn-primary">See upcoming work</a>
-          <a href="https://wa.me/2348000000000?text=Hello%20Solomon!%20I%20would%20like%20to%20discuss%20a%20project." 
-             target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp">
-            <span>WhatsApp me</span>
-          </a>
-          <a href="#contact" class="btn btn-ghost">Send an inquiry</a>
-        </div>
-
-        <div class="hero-meta-bar">
-          <span>&bull; B.Sc. Computer Science</span>
-          <span>&bull; Full-Stack &amp; CMS</span>
-          <span>&bull; Lagos, Nigeria &mdash; Working Worldwide</span>
-        </div>
-      </div>
-    </section>
-
-    <!-- ==========================================================================
-         About Section (Positioned high for real personal connection)
-         ========================================================================== -->
-    <section class="section" id="about">
-      <div class="wrap">
-        <div class="section-head">
-          <p class="label">About</p>
-          <h2>Computer Science foundation, real-world execution</h2>
-        </div>
-
-        <div class="about-grid">
-          <div class="about-text">
-            <p>
-              I studied <strong>Computer Science</strong> because I wanted to understand how software really works — how algorithms run efficiently, how databases handle concurrent requests, and how systems stay reliable under load.
-            </p>
-            <p>
-              Instead of just patching templates together, I approach every website or application with that engineering mindset. When you need a custom, dynamic platform, I build with <strong>React, Next.js, Node.js, and Express</strong>, backed by modern databases like <strong>Supabase, MySQL, and MongoDB</strong>.
-            </p>
-            <p>
-              When businesses need a clean website they can easily manage themselves, or an e-commerce store that sells smoothly from day one, I deliver custom <strong>WordPress and WooCommerce</strong> solutions built cleanly without the typical plugin bloat that slows sites down.
-            </p>
-            <p>
-              I value clean code, fast load times, and clear communication. If you need a digital solution that looks professional and actually delivers results, let's talk.
-            </p>
+    <section class="hero-section">
+      <div class="wrap hero-grid">
+        <div class="hero-left-content">
+          <div class="hero-kicker-badge">
+            <span class="kicker-dot"></span>
+            <span>Full-Stack Developer</span>
           </div>
 
-          <aside class="about-card">
-            <h3>Quick Summary</h3>
-            <div class="about-points">
-              <div class="point">
-                <span class="point-label">Background</span>
-                <span class="point-val">Computer Science Graduate</span>
-              </div>
-              <div class="point">
-                <span class="point-label">Focus</span>
-                <span class="point-val">Full-Stack Web &amp; E-commerce</span>
-              </div>
-              <div class="point">
-                <span class="point-label">Approach</span>
-                <span class="point-val">Clean Code, Fast Loads, Zero Bloat</span>
-              </div>
-              <div class="point">
-                <span class="point-label">Location</span>
-                <span class="point-val">Lagos, Nigeria (UTC+1, Remote-Ready)</span>
-              </div>
-            </div>
-          </aside>
-        </div>
-      </div>
-    </section>
+          <h1 class="hero-title">
+            Turning Ideas into<br />
+            <span class="highlight-orange">Powerful</span> Websites
+          </h1>
 
-    <!-- ==========================================================================
-         Services Section
-         ========================================================================== -->
-    <section class="section" id="services">
-      <div class="wrap">
-        <div class="section-head">
-          <p class="label">Services</p>
-          <h2>Professional digital services</h2>
-          <p class="section-intro">Practical digital solutions built for individuals, brands, and businesses looking to establish a strong online presence.</p>
-        </div>
+          <p class="hero-description">
+            I'm Solomon Kayode, a Full-Stack Developer, helping individuals and businesses build modern, fast and scalable web solutions.
+          </p>
 
-        <div class="services-grid">
-          <!-- 1 -->
-          <div class="service-card">
-            <div>
-              <h3>Full-Stack Web Development</h3>
-              <p>End-to-end web applications engineered from front to back. Clean APIs, secure database structures, and responsive user interfaces built for scale.</p>
-            </div>
-            <span class="service-tech">React &bull; Next.js &bull; Node.js &bull; Express</span>
-          </div>
-
-          <!-- 2 -->
-          <div class="service-card">
-            <div>
-              <h3>Website Design and Development</h3>
-              <p>Modern, responsive brand websites tailored to communicate your value clearly and turn visitors into paying clients.</p>
-            </div>
-            <span class="service-tech">HTML5 &bull; CSS3 &bull; JavaScript &bull; SEO</span>
-          </div>
-
-          <!-- 3 -->
-          <div class="service-card">
-            <div>
-              <h3>WordPress Development</h3>
-              <p>Custom WordPress websites engineered without slow page-builder bloat, giving you an easy-to-manage site with high performance.</p>
-            </div>
-            <span class="service-tech">WordPress &bull; Elementor &bull; Custom Themes</span>
-          </div>
-
-          <!-- 4 -->
-          <div class="service-card">
-            <div>
-              <h3>WooCommerce &amp; E-commerce Solutions</h3>
-              <p>High-converting online stores with optimized checkout funnels, inventory tracking, and secure payment gateway integration.</p>
-            </div>
-            <span class="service-tech">WooCommerce &bull; MySQL &bull; Gateways</span>
-          </div>
-
-          <!-- 5 -->
-          <div class="service-card">
-            <div>
-              <h3>Web Application Development</h3>
-              <p>Custom internal tools, dashboards, and interactive web software designed to streamline operations and handle real data workflows.</p>
-            </div>
-            <span class="service-tech">React &bull; Supabase &bull; MongoDB &bull; Node</span>
-          </div>
-
-          <!-- 6 -->
-          <div class="service-card">
-            <div>
-              <h3>Responsive Website Design</h3>
-              <p>Mobile-first layouts tested to ensure your website looks sharp and works flawlessly across phones, tablets, and desktop screens.</p>
-            </div>
-            <span class="service-tech">CSS Grid &bull; Flexbox &bull; Bootstrap</span>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ==========================================================================
-         Technologies Section
-         ========================================================================== -->
-    <section class="section" id="stack">
-      <div class="wrap">
-        <div class="section-head">
-          <p class="label">Stack</p>
-          <h2>Technologies I work with</h2>
-          <p class="section-intro">Core tools and frameworks I use to engineer reliable, fast websites and applications.</p>
-        </div>
-
-        <div class="stack-grid">
-          <!-- Frontend -->
-          <div class="stack-group">
-            <p class="stack-group-title">Frontend Engineering</p>
-            <div class="pills-wrap">
-              <span class="pill">React</span>
-              <span class="pill">Next.js</span>
-              <span class="pill">JavaScript</span>
-              <span class="pill">HTML</span>
-              <span class="pill">CSS</span>
-              <span class="pill">Bootstrap</span>
-            </div>
-            <p class="stack-note">Component-driven interfaces, responsive CSS layouts, and server-rendered Next.js pages.</p>
-          </div>
-
-          <!-- Backend & APIs -->
-          <div class="stack-group">
-            <p class="stack-group-title">Backend &amp; APIs</p>
-            <div class="pills-wrap">
-              <span class="pill">Node.js</span>
-              <span class="pill">Express.js</span>
-              <span class="pill">REST APIs</span>
-            </div>
-            <p class="stack-note">Lightweight server architecture, secure API routing, and backend business logic.</p>
-          </div>
-
-          <!-- Databases -->
-          <div class="stack-group">
-            <p class="stack-group-title">Databases &amp; Storage</p>
-            <div class="pills-wrap">
-              <span class="pill">Supabase</span>
-              <span class="pill">MySQL</span>
-              <span class="pill">MongoDB</span>
-            </div>
-            <p class="stack-note">Relational SQL data modeling, PostgreSQL with Supabase, and NoSQL with MongoDB.</p>
-          </div>
-
-          <!-- CMS & Workflow -->
-          <div class="stack-group">
-            <p class="stack-group-title">CMS, Commerce &amp; Workflow</p>
-            <div class="pills-wrap">
-              <span class="pill">WordPress</span>
-              <span class="pill">WooCommerce</span>
-              <span class="pill">Elementor</span>
-              <span class="pill">Git</span>
-            </div>
-            <p class="stack-note">Content hubs, e-commerce checkout flows, and clean version control with Git.</p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ==========================================================================
-         Selected Work Section (3 Polished Coming Soon Projects)
-         ========================================================================== -->
-    <section class="section" id="projects">
-      <div class="wrap">
-        <div class="section-head">
-          <p class="label">Selected Work</p>
-          <h2>Upcoming flagship projects</h2>
-          <p class="section-intro">Currently in active development. These three projects will showcase full-stack architectures and e-commerce workflows.</p>
-        </div>
-
-        <div class="projects-grid">
-          <!-- Project 1 -->
-          <div class="project-card">
-            <div class="project-thumb">
-              <img src="assets/project-hotel.svg" alt="Hotel Website Preview" loading="lazy" />
-              <span class="soon-badge">Coming Soon</span>
-            </div>
-            <div class="project-body">
-              <h3>Hotel Website</h3>
-              <p>A luxury boutique hotel website featuring room availability showcases, date-picker reservation flows, and direct guest inquiry handling.</p>
-              <div class="project-stack">Next.js &bull; Node.js &bull; Supabase</div>
-            </div>
-          </div>
-
-          <!-- Project 2 -->
-          <div class="project-card">
-            <div class="project-thumb">
-              <img src="assets/project-ecommerce.svg" alt="E-commerce Website Preview" loading="lazy" />
-              <span class="soon-badge">Coming Soon</span>
-            </div>
-            <div class="project-body">
-              <h3>E-commerce Website</h3>
-              <p>A modern retail storefront engineered with live product catalog filtering, slide-out cart drawer, and WooCommerce checkout integration.</p>
-              <div class="project-stack">WooCommerce &bull; WordPress &bull; MySQL</div>
-            </div>
-          </div>
-
-          <!-- Project 3 -->
-          <div class="project-card">
-            <div class="project-thumb">
-              <img src="assets/project-realestate.svg" alt="Real Estate Website Preview" loading="lazy" />
-              <span class="soon-badge">Coming Soon</span>
-            </div>
-            <div class="project-body">
-              <h3>Real Estate Website</h3>
-              <p>A property marketplace portal with location-based filtering, detailed floorplan previews, and scheduled inspection booking forms.</p>
-              <div class="project-stack">React &bull; Express &bull; MongoDB</div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ==========================================================================
-         Contact Section
-         ========================================================================== -->
-    <section class="section" id="contact">
-      <div class="wrap">
-        <div class="section-head">
-          <p class="label">Contact</p>
-          <h2>Have a project? Let's talk</h2>
-          <p class="section-intro">Send a message through the form or reach out directly on WhatsApp or email.</p>
-        </div>
-
-        <div class="contact-grid">
-          <!-- Form -->
-          <form id="contactForm">
-            <div class="form-group">
-              <label for="name">Your Name</label>
-              <input type="text" id="name" name="name" placeholder="John Doe" required />
-            </div>
-
-            <div class="form-group">
-              <label for="email">Email Address</label>
-              <input type="email" id="email" name="email" placeholder="john@example.com" required />
-            </div>
-
-            <div class="form-group">
-              <label for="service">Service Required</label>
-              <select id="service" name="service">
-                <option value="Full-Stack Web Development">Full-Stack Web Development</option>
-                <option value="Website Design and Development">Website Design and Development</option>
-                <option value="WordPress Development">WordPress Development</option>
-                <option value="WooCommerce & E-commerce">WooCommerce &amp; E-commerce</option>
-                <option value="Web Application Development">Web Application Development</option>
-                <option value="Responsive Website Design">Responsive Website Design</option>
-              </select>
-            </div>
-
-            <div class="form-group">
-              <label for="message">Project Details</label>
-              <textarea id="message" name="message" rows="4" placeholder="Briefly describe what you're looking to build..." required></textarea>
-            </div>
-
-            <button type="submit" class="btn btn-primary" style="width: 100%; margin-top: 6px;">Send Message</button>
-            <div class="form-feedback" id="formFeedback"></div>
-          </form>
-
-          <!-- Direct Channels -->
-          <div class="contact-channels">
-            <a href="https://wa.me/2348000000000?text=Hello%20Solomon!%20I%20would%20like%20to%20discuss%20a%20project." 
-               target="_blank" rel="noopener noreferrer" class="channel-card">
-              <div class="channel-info">
-                <h4>WhatsApp</h4>
-                <p>Chat directly for quick responses</p>
-              </div>
-              <span class="channel-action">Chat &rarr;</span>
+          <div class="hero-buttons">
+            <a href="#projects" class="btn-pill-green">
+              <span>View My Work &rarr;</span>
             </a>
+            <a href="#contact" class="btn-pill-outline">
+              <span>Get In Touch</span>
+            </a>
+          </div>
+        </div>
 
-            <div class="channel-card">
-              <div class="channel-info">
-                <h4>Email</h4>
-                <p>solomonkayode.dev@gmail.com</p>
+        <div class="hero-right-visual">
+          <div class="hero-graphic-card">
+            <img src="assets/hero-graphic.svg" alt="Abstract architectural code illustration" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+         About Me Section
+         ========================================================================== -->
+    <section class="about-section" id="about">
+      <div class="wrap about-grid">
+        <div class="about-photo-wrapper">
+          <img src="assets/about-workspace.jpg" alt="Solomon Kayode developer workspace with laptop and coffee" />
+        </div>
+
+        <div class="about-content">
+          <div class="section-marker">
+            <span class="dash"></span>
+            <span>About Me</span>
+          </div>
+
+          <h2 class="section-heading">Hello, I'm Solomon Kayode</h2>
+
+          <div class="about-body">
+            <p>
+              I'm a <strong>Computer Science graduate</strong> with a passion for technology, problem-solving and creating digital solutions. I enjoy turning complex ideas into simple, beautiful and functional websites.
+            </p>
+            <p>
+              When I'm not coding, you'll find me exploring new tech, learning new skills and staying productive.
+            </p>
+          </div>
+
+          <div>
+            <a href="#contact" class="btn-pill-green">
+              <span>Learn More &rarr;</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+         My Services Section
+         ========================================================================== -->
+    <section class="services-section" id="services">
+      <div class="wrap services-layout">
+        <div class="services-left-intro">
+          <div class="section-marker">
+            <span class="dash"></span>
+            <span>My Services</span>
+          </div>
+          <h2 class="section-heading">What I Offer</h2>
+          <p class="section-subtext">
+            Professional services to help you build, grow and stand out online.
+          </p>
+        </div>
+
+        <div class="services-grid-cards">
+          <!-- Card 1: Web Design & Responsive -->
+          <div class="service-box">
+            <div class="service-icon-circle">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="2" y="3" width="20" height="14" rx="2" ry="2"/>
+                <line x1="8" y1="21" x2="16" y2="21"/>
+                <line x1="12" y1="17" x2="12" y2="21"/>
+              </svg>
+            </div>
+            <div class="service-info">
+              <h3>Web Design</h3>
+              <p>Modern and responsive designs.</p>
+            </div>
+          </div>
+
+          <!-- Card 2: WordPress Development -->
+          <div class="service-box">
+            <div class="service-icon-circle">
+              <svg viewBox="0 0 24 24" fill="currentColor">
+                <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-8.2 10c0-1.6.45-3.09 1.23-4.37l4.31 11.82C6.07 18.23 3.8 15.38 3.8 12zm8.2 8.2c-.93 0-1.83-.17-2.66-.48l2.9-8.41 2.97 8.15c-.97.47-2.06.74-3.21.74zm1.48-13.62c.7 0 1.25.07 1.25.07l-.23 1.09s-.4-.05-.84-.05c-1 0-1.72.63-1.72 1.63v1.17h2.3l-.33 1.13h-1.97v7.55l3.87-11.45c.87 1.2 1.39 2.68 1.39 4.28 0 2.21-.93 4.2-2.42 5.6l-1.3-9.02z"/>
+              </svg>
+            </div>
+            <div class="service-info">
+              <h3>WordPress Development</h3>
+              <p>Powerful and flexible websites.</p>
+            </div>
+          </div>
+
+          <!-- Card 3: E-commerce Solutions -->
+          <div class="service-box">
+            <div class="service-icon-circle">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="9" cy="21" r="1"/>
+                <circle cx="20" cy="21" r="1"/>
+                <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/>
+              </svg>
+            </div>
+            <div class="service-info">
+              <h3>E-commerce Solutions</h3>
+              <p>Sell online with ease.</p>
+            </div>
+          </div>
+
+          <!-- Card 4: Web Development -->
+          <div class="service-box">
+            <div class="service-icon-circle">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="16 18 22 12 16 6"/>
+                <polyline points="8 6 2 12 8 18"/>
+              </svg>
+            </div>
+            <div class="service-info">
+              <h3>Web Development</h3>
+              <p>Custom web applications.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+         My Tech Stack Section
+         ========================================================================== -->
+    <section class="tech-section" id="stack">
+      <div class="wrap">
+        <div class="tech-panel">
+          <div class="tech-left-intro">
+            <div class="section-marker">
+              <span class="dash"></span>
+              <span>My Tech Stack</span>
+            </div>
+            <h2 class="section-heading">Technologies I Work With</h2>
+            <p class="section-subtext">
+              A versatile stack to bring your ideas to life.
+            </p>
+          </div>
+
+          <div class="tech-icons-cluster">
+            <!-- Row 1: HTML5, CSS3, JS, React, Next, Node, WP -->
+            <div class="tech-icons-row">
+              <div class="tech-badge-item" title="HTML5">
+                <img src="assets/icons/html5.svg" alt="HTML5" />
               </div>
-              <button type="button" class="channel-action" id="copyEmailBtn">Copy</button>
+              <div class="tech-badge-item" title="CSS3">
+                <img src="assets/icons/css3.svg" alt="CSS3" />
+              </div>
+              <div class="tech-badge-item" title="JavaScript">
+                <img src="assets/icons/javascript.svg" alt="JavaScript" />
+              </div>
+              <div class="tech-badge-item" title="React">
+                <img src="assets/icons/react.svg" alt="React" />
+              </div>
+              <div class="tech-badge-item" title="Next.js">
+                <img src="assets/icons/nextjs.svg" alt="Next.js" />
+              </div>
+              <div class="tech-badge-item" title="Node.js">
+                <img src="assets/icons/nodejs.svg" alt="Node.js" />
+              </div>
+              <div class="tech-badge-item" title="WordPress">
+                <img src="assets/icons/wordpress.svg" alt="WordPress" />
+              </div>
             </div>
 
-            <div class="channel-card" style="opacity: 0.9;">
-              <div class="channel-info">
-                <h4>Location &amp; Availability</h4>
-                <p>Lagos, Nigeria &bull; Available for Remote &amp; Global Work</p>
+            <!-- Row 2: MySQL, MongoDB, WooCommerce, Bootstrap, Git -->
+            <div class="tech-icons-row" style="margin-left: 24px;">
+              <div class="tech-badge-item" title="MySQL">
+                <img src="assets/icons/mysql.svg" alt="MySQL" />
+              </div>
+              <div class="tech-badge-item" title="MongoDB">
+                <img src="assets/icons/mongodb.svg" alt="MongoDB" />
+              </div>
+              <div class="tech-badge-item" title="WooCommerce">
+                <img src="assets/icons/woocommerce.svg" alt="WooCommerce" />
+              </div>
+              <div class="tech-badge-item" title="Bootstrap">
+                <img src="assets/icons/bootstrap.svg" alt="Bootstrap" />
+              </div>
+              <div class="tech-badge-item" title="Git">
+                <img src="assets/icons/git.svg" alt="Git" />
               </div>
             </div>
           </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+         My Projects / Selected Work Section
+         ========================================================================== -->
+    <section class="projects-section" id="projects">
+      <div class="wrap">
+        <div class="projects-top-row">
+          <div>
+            <div class="section-marker">
+              <span class="dash"></span>
+              <span>My Projects</span>
+            </div>
+            <h2 class="section-heading">Selected Work</h2>
+            <p class="section-subtext">
+              A showcase of some projects I'm working on and planning to deliver.
+            </p>
+          </div>
+
+          <a href="#contact" class="btn-pill-green">
+            <span>View All Projects &rarr;</span>
+          </a>
+        </div>
+
+        <div class="projects-card-grid">
+          <!-- Card 1: Hotel Website -->
+          <div class="project-card-item">
+            <div class="project-card-thumb">
+              <img src="assets/thumb-hotel.jpg" alt="Hotel Website Preview" loading="lazy" />
+              <span class="badge-coming-soon">Coming Soon</span>
+            </div>
+            <div class="project-card-caption">
+              <h3>Hotel Website</h3>
+              <p>A modern hotel website with booking functionality.</p>
+            </div>
+          </div>
+
+          <!-- Card 2: E-commerce Website -->
+          <div class="project-card-item">
+            <div class="project-card-thumb">
+              <img src="assets/thumb-ecommerce.jpg" alt="E-commerce Website Preview" loading="lazy" />
+              <span class="badge-coming-soon">Coming Soon</span>
+            </div>
+            <div class="project-card-caption">
+              <h3>E-commerce Website</h3>
+              <p>A sleek online store with advanced features.</p>
+            </div>
+          </div>
+
+          <!-- Card 3: Real Estate Website -->
+          <div class="project-card-item">
+            <div class="project-card-thumb">
+              <img src="assets/thumb-realestate.jpg" alt="Real Estate Website Preview" loading="lazy" />
+              <span class="badge-coming-soon">Coming Soon</span>
+            </div>
+            <div class="project-card-caption">
+              <h3>Real Estate Website</h3>
+              <p>A property website with search and listings.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+         Get In Touch Section
+         ========================================================================== -->
+    <section class="contact-section" id="contact">
+      <div class="wrap">
+        <div class="contact-panel">
+          <div class="contact-left-col">
+            <div class="section-marker">
+              <span class="dash"></span>
+              <span>Get In Touch</span>
+            </div>
+
+            <h2 class="section-heading">Let's Work Together</h2>
+
+            <p class="section-subtext" style="margin-top: 10px;">
+              Have a project in mind or want to discuss a new idea? I'd love to hear from you.
+            </p>
+
+            <div class="contact-social-row">
+              <a href="https://wa.me/2348000000000?text=Hello%20Solomon!%20I%20would%20like%20to%20discuss%20a%20project." 
+                 target="_blank" rel="noopener noreferrer" class="btn-whatsapp-chat">
+                <svg viewBox="0 0 24 24"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.711 2.598 2.664-.698c.969.584 1.777.818 2.796.818 3.179 0 5.765-2.587 5.766-5.767.001-3.181-2.583-5.766-5.766-5.766zm9.969 5.766c-.002 5.518-4.487 9.998-10 9.998-1.748 0-3.376-.452-4.802-1.246l-5.198 1.36 1.385-5.061c-.88-1.488-1.385-3.228-1.385-5.051 0-5.519 4.485-10 10-10 5.515.002 10 4.484 10 10z"/></svg>
+                <span>Chat on WhatsApp</span>
+              </a>
+
+              <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="social-circle-link" aria-label="GitHub">
+                <svg viewBox="0 0 24 24"><path d="M12 .5A12 12 0 0 0 8.2 23.9c.6.1.8-.3.8-.6v-2.1c-3.3.7-4-1.6-4-1.6-.5-1.4-1.3-1.8-1.3-1.8-1.1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1.1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.8-1.6-2.7-.3-5.5-1.3-5.5-6 0-1.3.5-2.4 1.2-3.2-.1-.3-.5-1.6.1-3.2 0 0 1-.3 3.3 1.2a11.4 11.4 0 0 1 6 0c2.3-1.5 3.3-1.2 3.3-1.2.6 1.6.2 2.9.1 3.2.8.8 1.2 1.9 1.2 3.2 0 4.7-2.8 5.7-5.5 6 .4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A12 12 0 0 0 12 .5Z"/></svg>
+              </a>
+
+              <a href="https://twitter.com" target="_blank" rel="noopener noreferrer" class="social-circle-link" aria-label="X / Twitter">
+                <svg viewBox="0 0 24 24"><path d="M18.24 2.25h3.31l-7.23 8.26 8.5 11.24h-6.66l-5.21-6.82-5.97 6.82H1.68l7.73-8.84L1.25 2.25h6.83l4.71 6.23 5.45-6.23zm-1.16 17.52h1.83L7.08 4.13H5.12l11.96 15.64z"/></svg>
+              </a>
+
+              <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" class="social-circle-link" aria-label="LinkedIn">
+                <svg viewBox="0 0 24 24"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.23 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45C23.2 24 24 23.23 24 22.27V1.73C24 .77 23.2 0 22.23 0z"/></svg>
+              </a>
+            </div>
+          </div>
+
+          <form id="contactForm" class="contact-form-wrap">
+            <div class="form-row-dual">
+              <input type="text" name="name" class="input-white" placeholder="Your Name *" required />
+              <input type="email" name="email" class="input-white" placeholder="Your Email *" required />
+            </div>
+
+            <div>
+              <textarea name="message" class="input-white" placeholder="Your Message..." required></textarea>
+            </div>
+
+            <button type="submit" class="btn-send-message">
+              <span>Send Message &rarr;</span>
+            </button>
+
+            <div class="form-alert" id="formAlert"></div>
+          </form>
         </div>
       </div>
     </section>
@@ -422,20 +418,22 @@
   <!-- ==========================================================================
        Footer
        ========================================================================== -->
-  <footer class="footer">
-    <div class="wrap footer-row">
-      <div>
-        <strong>Solomon Kayode</strong> &mdash; Full-Stack Developer &bull; Lagos, Nigeria
+  <footer class="site-footer">
+    <div class="wrap footer-content-row">
+      <div class="footer-brand">
+        <img src="assets/sk-logo-white.svg" alt="Solomon Kayode" />
       </div>
-      <div class="footer-links">
+
+      <div class="footer-copyright">
+        &copy; 2026 Solomon Kayode. All rights reserved.
+      </div>
+
+      <div class="footer-nav">
+        <a href="#top">Home</a>
         <a href="#about">About</a>
         <a href="#services">Services</a>
-        <a href="#stack">Stack</a>
-        <a href="#projects">Work</a>
+        <a href="#projects">Projects</a>
         <a href="#contact">Contact</a>
-      </div>
-      <div>
-        &copy; 2026 Solomon Kayode
       </div>
     </div>
   </footer>

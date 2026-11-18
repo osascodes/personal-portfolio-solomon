@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 320" width="500" height="320">
+  <defs>
+    <clipPath id="heroCardClip">
+      <rect width="500" height="320" rx="20" />
+    </clipPath>
+  </defs>
+
+  <!-- Container Base -->
+  <g clip-path="url(#heroCardClip)">
+    <rect width="500" height="320" fill="#F4F1EA" />
+    
+    <!-- Left soft cream shape -->
+    <path d="M 0 320 L 0 0 L 220 0 Q 230 180 180 320 Z" fill="#EAE6DC" opacity="0.6"/>
+
+    <!-- Subtle vertical architectural line -->
+    <line x1="245" y1="0" x2="245" y2="320" stroke="#DCD8CD" stroke-width="1.2" />
+
+    <!-- Dark Forest Green Arch / Curved Geometry -->
+    <path d="M 255 170 Q 255 60 325 60 L 420 60 Q 420 170 325 170 Z" fill="#132B1E" />
+
+    <!-- Warm Terracotta Semicircle -->
+    <path d="M 260 270 A 90 90 0 0 1 440 270 Z" fill="#D97736" />
+
+    <!-- Code Symbol </> -->
+    <g transform="translate(435, 110)">
+      <path d="M -12 -18 L -24 0 L -12 18" fill="none" stroke="#132B1E" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M 12 -18 L 24 0 L 12 18" fill="none" stroke="#132B1E" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+      <line x1="6" y1="-22" x2="-6" y2="22" stroke="#132B1E" stroke-width="4" stroke-linecap="round"/>
+    </g>
+
+    <!-- Dot Grid Pattern (4 x 3) -->
+    <g fill="#132B1E" opacity="0.75" transform="translate(445, 165)">
+      <circle cx="0" cy="0" r="2.5" />
+      <circle cx="15" cy="0" r="2.5" />
+      <circle cx="30" cy="0" r="2.5" />
+      <circle cx="45" cy="0" r="2.5" />
+
+      <circle cx="0" cy="14" r="2.5" />
+      <circle cx="15" cy="14" r="2.5" />
+      <circle cx="30" cy="14" r="2.5" />
+      <circle cx="45" cy="14" r="2.5" />
+
+      <circle cx="0" cy="28" r="2.5" />
+      <circle cx="15" cy="28" r="2.5" />
+      <circle cx="30" cy="28" r="2.5" />
+      <circle cx="45" cy="28" r="2.5" />
+    </g>
+
+    <!-- Outer Hairline Border -->
+    <rect x="0.5" y="0.5" width="499" height="319" rx="19.5" fill="none" stroke="#E2DDD2" stroke-width="1"/>
+  </g>
+</svg>
