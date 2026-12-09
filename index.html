@@ -66,12 +66,10 @@
       </a>
 
       <button type="button" class="menu-toggle" id="menuToggle" aria-label="Toggle navigation menu"
-        aria-expanded="false">
-        <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round">
-          <line x1="3" y1="6" x2="21" y2="6" />
-          <line x1="3" y1="12" x2="21" y2="12" />
-          <line x1="3" y1="18" x2="21" y2="18" />
-        </svg>
+        aria-expanded="false" aria-controls="mobileDrawer">
+        <span class="hamburger-box">
+          <span class="hamburger-inner"></span>
+        </span>
       </button>
     </div>
 
@@ -350,21 +348,20 @@
 
         <div class="projects-card-grid">
           <!-- Card 1: Hotel Website (Full Stack) -->
-          <div class="project-card-item" data-category="fullstack">
+          <div class="project-card-item" data-category="frontend">
             <div class="project-card-thumb">
-              <img src="assets/school-project.png" alt="Modern hotel exterior with pool and warm hospitality lighting"
-                loading="lazy" />
-            
+              <img src="assets/school-project.jpg" alt="Kingsbridge Academy school website homepage" loading="lazy" />
             </div>
-            
-<div class="project-card-caption">
+            <div class="project-card-caption">
               <div class="project-card-header-row">
                 <h3>Kingsbridge Academy</h3>
                 <span class="project-category-tag">Frontend</span>
               </div>
               <p>A modern, responsive school website showcasing academics, admissions, facilities and student life.</p>
-               <a href="YOUR_LIVE_URL" target="_blank" rel="noopener noreferrer">View Live ↗️</a>
-    <a href="YOUR_GITHUB_URL" target="_blank" rel="noopener noreferrer">View Code ↗️</a>
+              <div class="project-actions">
+                <a href="https://kingbridge-academy.vercel.app/" target="_blank" rel="noopener noreferrer" class="btn-project-link">View Live ↗</a>
+                <a href="https://github.com/osascodes/Kingbridge-academy" target="_blank" rel="noopener noreferrer" class="btn-project-link btn-project-secondary">View Code ↗</a>
+              </div>
             </div>
           </div>
   
@@ -424,17 +421,22 @@
               Have a project in mind or want to discuss a new idea? I'd love to hear from you.
             </p>
 
-            <!-- Visible Contact Details Placeholders -->
+            <!-- Visible Contact Details -->
             <div class="contact-details-list">
               <div class="contact-detail-item">
                 <span class="detail-label">Email:</span>
-                <span class="detail-value">ayewumisolomon@gmail.com</span>
-                <button type="button" class="btn-copy-mini" id="copyEmailBtn" title="Copy email address">Copy</button>
+                <span class="detail-value" id="emailValue">ayewumisolomon@gmail.com</span>
+                <button type="button" class="btn-copy-mini" id="copyEmailBtn" title="Copy email address" aria-label="Copy email address">Copy</button>
               </div>
 
               <div class="contact-detail-item">
                 <span class="detail-label">Phone:</span>
                 <span class="detail-value">+234 07069077145</span>
+              </div>
+
+              <div class="contact-detail-item">
+                <span class="detail-label">Location:</span>
+                <span class="detail-value">Lagos, Nigeria</span>
               </div>
             </div>
 
@@ -477,34 +479,45 @@
           <!-- Working Form with Full Name, Email, Phone, Service Required dropdown, Message -->
           <form id="contactForm" class="contact-form-wrap" novalidate>
             <div class="form-row-dual">
-              <input type="text" name="fullName" class="input-white" placeholder="Full Name *" required />
-              <input type="email" name="emailAddress" class="input-white" placeholder="Email Address *" required />
+              <div class="form-field">
+                <input type="text" name="fullName" id="fullName" class="input-white" placeholder="Full Name *" required aria-required="true" />
+                <span class="field-error" id="fullName-error" aria-live="polite"></span>
+              </div>
+              <div class="form-field">
+                <input type="email" name="emailAddress" id="emailAddress" class="input-white" placeholder="Email Address *" required aria-required="true" />
+                <span class="field-error" id="emailAddress-error" aria-live="polite"></span>
+              </div>
             </div>
 
             <div class="form-row-dual">
-              <input type="tel" name="phoneNumber" class="input-white" placeholder="Phone Number *" required />
-
-              <select name="serviceRequired" class="input-white select-white" required>
-                <option value="" disabled selected>Service Required *</option>
-                <option value="Website">Website</option>
-                <option value="Online Store">Online Store</option>
-                <option value="Web Application">Web Application</option>
-                <option value="WordPress Website">WordPress Website</option>
-                <option value="Website Redesign">Website Redesign</option>
-                <option value="Other">Other</option>
-              </select>
+              <div class="form-field">
+                <input type="tel" name="phoneNumber" id="phoneNumber" class="input-white" placeholder="Phone Number *" required aria-required="true" />
+                <span class="field-error" id="phoneNumber-error" aria-live="polite"></span>
+              </div>
+              <div class="form-field">
+                <select name="serviceRequired" id="serviceRequired" class="input-white select-white" required aria-required="true">
+                  <option value="" disabled selected>Service Required *</option>
+                  <option value="Website">Website</option>
+                  <option value="Online Store">Online Store</option>
+                  <option value="Web Application">Web Application</option>
+                  <option value="WordPress Website">WordPress Website</option>
+                  <option value="Website Redesign">Website Redesign</option>
+                  <option value="Other">Other</option>
+                </select>
+                <span class="field-error" id="serviceRequired-error" aria-live="polite"></span>
+              </div>
             </div>
 
-            <div>
-              <textarea name="contactMessage" class="input-white" placeholder="Your Message... *" rows="4"
-                required></textarea>
+            <div class="form-field">
+              <textarea name="contactMessage" id="contactMessage" class="input-white" placeholder="Your Message... *" rows="4" required aria-required="true"></textarea>
+              <span class="field-error" id="contactMessage-error" aria-live="polite"></span>
             </div>
 
             <button type="submit" class="btn-send-message" id="submitContactBtn">
-              <span>Send Message &rarr;</span>
+              <span>Send Message →</span>
             </button>
 
-            <div class="form-alert" id="formAlert" aria-live="polite"></div>
+            <div class="form-alert" id="formAlert" aria-live="polite" role="status"></div>
           </form>
         </div>
       </div>
@@ -534,7 +547,7 @@
     </div>
   </footer>
 
-  <script src="js/main.js"></script>
+  <script type="module" src="js/main.js"></script>
 </body>
 
 </html>
