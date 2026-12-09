@@ -92,7 +92,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
   // IMPORTANT: Replace with your Formspree form endpoint after creating one
   // Go to https://formspree.io → New Form → set recipient to ayewumisolomon@gmail.com → copy the form URL
-  const FORMSPREE_ENDPOINT = 'https://formspree.io/f/YOUR_FORM_ID';
+  const FORMSPREE_ENDPOINT = 'https://formspree.io/f/xzegdgan';
 
   if (contactForm && formAlert && submitBtn) {
     const fields = {
