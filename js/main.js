@@ -1,13 +1,8 @@
-/**
- * Solomon Kayode — Portfolio Scripts
- * Navigation, Filtering, Form Validation & Email Delivery, Animations
- */
-
 document.addEventListener('DOMContentLoaded', () => {
-  // Enable animations only when JS is available
+  
   document.body.classList.add('js-enabled');
 
-  // 1. Mobile Menu Toggle with Hamburger → X
+  
   const menuToggle = document.getElementById('menuToggle');
   const mobileDrawer = document.getElementById('mobileDrawer');
 
@@ -29,7 +24,6 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   }
 
-  // 2. Active Navigation Spy on Scroll
   const sections = document.querySelectorAll('section[id]');
   const navLinks = document.querySelectorAll('.nav-menu .nav-link');
 
@@ -51,7 +45,7 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   }, { passive: true });
 
-  // 3. Project Category Filtering
+ 
   const filterButtons = document.querySelectorAll('.filter-btn');
   const projectCards = document.querySelectorAll('.project-card-item');
 
@@ -69,7 +63,7 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   });
 
-  // 4. Copy Email
+  
   const copyEmailBtn = document.getElementById('copyEmailBtn');
   const emailValue = document.getElementById('emailValue');
   if (copyEmailBtn && emailValue) {
@@ -85,13 +79,10 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   }
 
-  // 5. Contact Form — Validation + Real Email Delivery via Formspree
   const contactForm = document.getElementById('contactForm');
   const formAlert = document.getElementById('formAlert');
   const submitBtn = document.getElementById('submitContactBtn');
 
-  // IMPORTANT: Replace with your Formspree form endpoint after creating one
-  // Go to https://formspree.io → New Form → set recipient to ayewumisolomon@gmail.com → copy the form URL
   const FORMSPREE_ENDPOINT = 'https://formspree.io/f/xzegdgan';
 
   if (contactForm && formAlert && submitBtn) {
@@ -155,7 +146,7 @@ document.addEventListener('DOMContentLoaded', () => {
         return;
       }
 
-      // Prevent duplicate submissions
+     
       submitBtn.disabled = true;
       const originalHTML = submitBtn.innerHTML;
       submitBtn.innerHTML = '<span>Sending…</span>';
@@ -196,7 +187,6 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   }
 
-  // 6. Scroll-triggered reveals
   const revealElements = document.querySelectorAll('.about-section, .services-section, .tech-section, .projects-section, .contact-section');
   const observer = new IntersectionObserver((entries) => {
     entries.forEach(entry => {

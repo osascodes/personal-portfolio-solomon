@@ -1,9 +1,3 @@
-/* ==========================================================================
-   Solomon Kayode — Portfolio Stylesheet
-   Refined Design: Warm Ivory, Deep Forest Green (#132B1E), Terracotta (#D97736)
-   Clean, Modern, Fully Responsive
-   ========================================================================== */
-
 @import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap');
 
 :root {
@@ -78,9 +72,7 @@ button, input, textarea, select {
   margin-inline: auto;
 }
 
-/* ==========================================================================
-   Header & Navigation
-   ========================================================================== */
+/* Header & Navigation */
 .site-header {
   position: sticky;
   top: 0;
@@ -170,7 +162,7 @@ button, input, textarea, select {
   transform: translateY(-1px);
 }
 
-/* Mobile Toggle - Hamburger to X */
+/* Mobile Hamburger */
 .menu-toggle {
   display: none;
   background: none;
@@ -261,9 +253,7 @@ body.menu-open {
   overflow: hidden;
 }
 
-/* ==========================================================================
-   Hero Section
-   ========================================================================== */
+/* Hero Section */
 .hero-section {
   padding: 64px 0 54px;
 }
@@ -377,9 +367,7 @@ h1.hero-title {
   display: block;
 }
 
-/* ==========================================================================
-   Section Markers & Titles
-   ========================================================================== */
+/* Section Markers & Titles */
 .section-marker {
   display: inline-flex;
   align-items: center;
@@ -415,9 +403,7 @@ p.section-subtext {
   max-width: 52ch;
 }
 
-/* ==========================================================================
-   About Section (Clean Text-Based Editorial Layout)
-   ========================================================================== */
+/* About Section */
 .about-section {
   padding: 68px 0;
 }
@@ -459,9 +445,7 @@ p.section-subtext {
   font-weight: 600;
 }
 
-/* ==========================================================================
-   My Services Section (4 Services 2x2 Grid)
-   ========================================================================== */
+/* Services Section */
 .services-section {
   padding: 60px 0;
 }
@@ -528,9 +512,7 @@ p.section-subtext {
   line-height: 1.5;
 }
 
-/* ==========================================================================
-   Tech Stack Section (Wide Panel Container)
-   ========================================================================== */
+/* Tech Stack Section */
 .tech-section {
   padding: 30px 0 60px;
 }
@@ -578,9 +560,7 @@ p.section-subtext {
   object-fit: contain;
 }
 
-/* ==========================================================================
-   Selected Work Section (Functional Filtering)
-   ========================================================================== */
+/* Selected Work Section */
 .projects-section {
   padding: 60px 0;
 }
@@ -767,9 +747,7 @@ p.section-subtext {
 }
 
 
-/* ==========================================================================
-   Get In Touch Section (Refined Form & Contact Details)
-   ========================================================================= */
+/* Get In Touch Section */
 .contact-section {
   padding: 30px 0 60px;
 }
@@ -988,9 +966,7 @@ textarea.input-white {
   border: 1px solid #FCA5A5;
 }
 
-/* ==========================================================================
-   Footer
-   ========================================================================== */
+/* Footer */
 .site-footer {
   background: var(--dark-green);
   color: #FFFFFF;
@@ -1039,9 +1015,7 @@ textarea.input-white {
   color: #FFFFFF;
 }
 
-/* ==========================================================================
-   Responsive Breakpoints
-   ========================================================================== */
+/* Responsive Breakpoints */
 @media (max-width: 900px) {
   .hero-grid {
     grid-template-columns: 1fr;
@@ -1156,7 +1130,7 @@ textarea.input-white {
   display: block;
 }
 
-/* Animations — only applied when JS enables them (content remains visible without JS) */
+/* Animations — only applied when JS enables them */
 @keyframes fadeUp {
   from {
     opacity: 0;
@@ -1221,7 +1195,7 @@ body.js-enabled .reveal.is-visible {
   }
 }
 
-/* Extra polish */
+
 .project-card-thumb img {
   object-fit: cover;
   object-position: center top;
